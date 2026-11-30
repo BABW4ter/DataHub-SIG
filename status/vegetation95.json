@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-11-23T20:06:08.348219+00:00",
+  "date_utc": "2026-11-30T21:19:22.551905+00:00",
   "scope": "Val-d'Oise 95",
   "results": {
     "communes": {
@@ -42,7 +42,7 @@
     },
     "arbres_osm": {
       "status": "verified_partial",
-      "detail": "27695 arbres OSM, inventaire participatif non exhaustif"
+      "detail": "27742 arbres OSM, inventaire participatif non exhaustif"
     },
     "inventaires_arbres": {
       "status": "metadata_only",
@@ -60,9 +60,9 @@
     {
       "source": "arbres_osm",
       "file": "arbres_osm_95.geojson",
-      "bytes": 9226174,
-      "sha256": "750ec41005695ae8e99dc3b43e693f83ad0efe74573d786c443e59feb585eed7",
-      "count": 27695
+      "bytes": 9239512,
+      "sha256": "45839a6db7b0597811e6dd0867c2cb4ae42d6b6f20e186db6426ee0f6bea8835",
+      "count": 27742
     }
   ],
   "complete": false
