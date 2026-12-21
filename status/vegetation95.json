@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-12-15T04:58:47.497773+00:00",
+  "date_utc": "2026-12-21T17:51:21.059701+00:00",
   "scope": "Val-d'Oise 95",
   "results": {
     "communes": {
@@ -41,8 +41,8 @@
       "layer": "BDTOPO_V3_DIFF:zone_de_vegetation"
     },
     "arbres_osm": {
-      "status": "verified_partial",
-      "detail": "27778 arbres OSM, inventaire participatif non exhaustif"
+      "status": "error",
+      "detail": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
     },
     "inventaires_arbres": {
       "status": "metadata_only",
@@ -56,13 +56,6 @@
       "bytes": 2605004,
       "sha256": "6e3f075cd75704ed0500987a3ea49486c6fb32d72c1083981f5f1f7a0846447a",
       "count": 183
-    },
-    {
-      "source": "arbres_osm",
-      "file": "arbres_osm_95.geojson",
-      "bytes": 9250373,
-      "sha256": "a701cd595bf2bec737522e0183401aadbf6897597433b77821682e650f025f30",
-      "count": 27778
     }
   ],
   "complete": false
